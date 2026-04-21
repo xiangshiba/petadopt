@@ -1,0 +1,6 @@
+{
+  "name": "PetAdopt",
+  "description": "极简宠物领养应用，支持在线浏览、发布与申请领养",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
